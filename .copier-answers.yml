@@ -1,0 +1,5 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: 30997e9
+_src_path: gh:lrittel/template-template
+github_repo: lrittel/template-nix-devshell
+title: Template for a Nix devshell based on a Nix flake and direnv
