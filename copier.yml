@@ -1,0 +1,9 @@
+packages:
+  type: str
+  help: Which packages should be installed? (space-separated)
+  default: ""
+
+_subdirectory: "template"
+
+_tasks:
+  - nix flake lock "path:."
